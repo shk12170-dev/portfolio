@@ -381,3 +381,6 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
 .duty-list h4 { margin: 0 0 6px; font-size: 15px; color: var(--accent); }
 .duty-list p { margin: 0; color: var(--sub); font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; word-break: keep-all; }
 @media (max-width: 760px) { .duty-list { grid-template-columns: 1fr; } .duty { padding: 18px 16px; } }
+
+.card.ts.wide { margin-bottom: 16px; }
+.stat-row + .sub, .stat-row + h3 { margin-top: 32px; }
